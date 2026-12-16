@@ -17,7 +17,7 @@ Engineering Physics undergraduate at UBC. I build ultrafast optical instruments,
 
   <img src="assets/chronocompose.png" alt="ChronoCompose plan view with task sheet and Gantt chart" width="700">
 
-- [enph-253-overcooked-cad](https://github.com/kevinwyn06/enph-253-overcooked-cad): CAD for our first-place 2024 ENPH 253 robots
+- [enph-253-overcooked-cad](https://github.com/kevinwyn06/enph-253-overcooked-cad): CAD for the assembly module of one of our first-place 2024 ENPH 253 robots
 
   <img src="assets/enph253.png" alt="ENPH 253 robots" width="700">
 
