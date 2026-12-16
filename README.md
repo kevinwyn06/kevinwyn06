@@ -11,5 +11,18 @@ Engineering Physics undergraduate at UBC. I build ultrafast optical instruments,
 - [ChronoCompose](https://chrono-compose.vercel.app): Gantt-plus-timeline planner and time tracker
 - [enph-253-overcooked-cad](https://github.com/kevinwyn06/enph-253-overcooked-cad): CAD for our first-place 2024 ENPH 253 robots
 
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://github.com/MilnerLab/App_Apps"><img src="assets/optical-centrifuge.png" alt="Optical centrifuge field rotating a molecule, with the measured 2D angular distribution" height="220"></a></td>
+    <td width="33%" align="center"><a href="https://chrono-compose.vercel.app"><img src="assets/chronocompose.png" alt="ChronoCompose plan view with task sheet and Gantt chart"></a></td>
+    <td width="33%" align="center"><a href="https://github.com/kevinwyn06/enph-253-overcooked-cad"><img src="assets/enph253-run.gif" alt="ENPH 253 competition run, sped up 6x"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Optical centrifuge</sub></td>
+    <td align="center"><sub>ChronoCompose</sub></td>
+    <td align="center"><sub>ENPH 253 competition run (6x speed)</sub></td>
+  </tr>
+</table>
+
 **Links:** [Google Scholar](https://scholar.google.ca/citations?user=yw1VN0EAAAAJ) · [ORCID](https://orcid.org/0009-0002-3655-0488)
 
