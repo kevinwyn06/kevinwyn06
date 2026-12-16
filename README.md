@@ -13,10 +13,6 @@ Engineering Physics undergraduate at UBC. I build ultrafast optical instruments,
 
   <sub>Adapted from K. Wang <i>et al.</i>, <i>Phys. Rev. A</i> <b>113</b>, 033107 (2026).</sub>
 
-- [ChronoCompose](https://chrono-compose.vercel.app): Gantt-plus-timeline planner and time tracker
-
-  <img src="assets/chronocompose.png" alt="ChronoCompose plan view with task sheet and Gantt chart" width="700">
-
 - [enph-253-overcooked-cad](https://github.com/kevinwyn06/enph-253-overcooked-cad): CAD for the assembly module of one of our first-place 2024 ENPH 253 robots
 
   <img src="assets/enph253.png" alt="ENPH 253 robots" width="700">
